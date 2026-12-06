@@ -13,5 +13,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run grader & harness fixture tests
+      - name: Run v0.2 grader fixture tests
         run: python3 -B scripts/test_eval_v02.py
+      - name: Run harness unit & integration tests (compare_runs, eval_agentic, figures)
+        run: python3 -B scripts/test_harness.py
+      - name: Validate v0.3-agentic task spec & reference solutions
+        run: python3 -B scripts/eval_agentic.py validate
+      - name: Verify paired comparison on recorded holdout runs
+        run: >
+          python3 -B scripts/compare_runs.py
+          runs/qwen4/holdout_qwen4_high_1024.jsonl
+          runs/inkling-2-mini/v0.2/scored/holdout_inkling_ref_minimal_1024.jsonl
+          --label-a "Qwen4 MoE (NVFP4)"
+          --label-b "Inkling 2 Mini (4-bit)"
+          --markdown
