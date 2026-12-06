@@ -1,0 +1,17 @@
+{
+  "probe": "lowcap_minimal_16",
+  "request_max_tokens": 16,
+  "extra": null,
+  "finish_reason": "length",
+  "usage": {
+    "prompt_tokens": 34,
+    "completion_tokens": 16,
+    "total_tokens": 50,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "has_thinking": true,
+  "has_final_channel": false,
+  "content": "<|message_model|><|content_thinking|>The user asks: Explain why 17 is prime, then return {"
+}

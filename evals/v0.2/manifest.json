@@ -1,0 +1,36 @@
+{
+  "version": "v0.2",
+  "frozen_at": "2026-11-23T20:54:00Z",
+  "hashes": {
+    "dev_jsonl_sha256": "eb3d5e9d49ac02698f8563aabece7085e9551f167fb9ad9b5ae263f1623b0efd",
+    "holdout_jsonl_sha256": "43ee2e209742849f513126422ce7590914d19a77ce4537260692f1f6846c703b",
+    "solutions_md_sha256": "f918aea9abde8547f3aafe759728d2c1142cb5722aaf863661bbcef15aa942e3",
+    "protocol_md_sha256": "0e48eba23ae27cfb84b358683c5377740c9dd023b02c92c5f2d0a71de46cc253",
+    "grader_py_sha256": "8d9af473d07f114a1bd513ec014a80f5a9645814fd0bedee0cd6c509f12b84c9",
+    "prompt_wrapper_sha256": "469e864c299d5a0ca8ed7c1105271392e3f76bede753c479ec578f6bd5942340"
+  },
+  "primary_metric": "correct / planned_items",
+  "exclusions_policy": "No holdout items excluded unless proven defective post-freeze, in which case report original score plus disclosed sensitivity score excluding the defective item.",
+  "selected_profile": "inkling_ref_minimal_1024",
+  "selection_rationale": "Reference (11/12 correct, 0 cap exits, 11.996s median) beat inkling_none_1024 (11/12, 1 cap exit, disqualified) and tied inkling_minimal_2048 (11/12, 0 cap exits, 12.494s median); fixed rule keeps reference on tie.",
+  "profiles": {
+    "inkling_ref_minimal_1024": {
+      "model": "~/.lmstudio/models/mlx-community/Inkling-2-Mini-4bit",
+      "revision": "mlx-community/Inkling-2-Mini-4bit",
+      "quantization": "4-bit",
+      "runtime": "MLX-LM 0.32.3.dev28+ge2b5bbd3b",
+      "inference_host": "MacBook Pro M1 Max, 64 GB unified memory",
+      "reasoning_effort": "minimal",
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "seed": 20261123,
+      "timeout": 180
+    }
+  },
+  "comparator": {
+    "preferred": "claude-opus-4-6",
+    "status": "blocked",
+    "blocker": "No authorized Opus 4.6 HTTP API endpoint with spend limit configured in environment."
+  }
+}

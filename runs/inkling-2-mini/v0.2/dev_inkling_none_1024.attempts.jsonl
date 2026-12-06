@@ -1,0 +1,12 @@
+{"id": "msr-dev-m1", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 17.856}
+{"id": "msr-dev-m2", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 8.545}
+{"id": "msr-dev-h1", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 11.91}
+{"id": "msr-dev-h2", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 20.352}
+{"id": "prg-dev-m1", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 11.777}
+{"id": "prg-dev-m2", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 10.482}
+{"id": "prg-dev-h1", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 13.977}
+{"id": "prg-dev-h2", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 47.242}
+{"id": "ins-dev-m1", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 5.675}
+{"id": "ins-dev-m2", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 12.088}
+{"id": "ins-dev-h1", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 21.447}
+{"id": "ins-dev-h2", "profile": "inkling_none_1024", "attempt": 1, "ok": true, "elapsed_seconds": 13.52}

@@ -1,0 +1,21 @@
+{
+  "probe": "lowcap_none_16",
+  "request_max_tokens": 16,
+  "extra": {
+    "chat_template_kwargs": {
+      "reasoning_effort": "none"
+    }
+  },
+  "finish_reason": "length",
+  "usage": {
+    "prompt_tokens": 32,
+    "completion_tokens": 16,
+    "total_tokens": 48,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "has_thinking": true,
+  "has_final_channel": false,
+  "content": "<|message_model|><|content_thinking|>The user asks: \"Explain why 17 is prime, then return"
+}

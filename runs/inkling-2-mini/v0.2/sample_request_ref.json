@@ -1,0 +1,14 @@
+{
+  "model": "~/.lmstudio/models/mlx-community/Inkling-2-Mini-4bit",
+  "messages": [
+    {
+      "role": "user",
+      "content": "A train leaves Station A at 08:15 traveling at 80 km/h. A second train leaves Station B (300 km away) toward Station A on a parallel track at 09:00 traveling at 100 km/h. How many minutes after 09:00 do the two trains meet? Give an integer.\n\nReturn only a JSON object with one string field named \"answer\". Do not include any text outside the JSON object. Keep the answer concise."
+    }
+  ],
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "seed": 20261123,
+  "max_tokens": 1024,
+  "stream": false
+}

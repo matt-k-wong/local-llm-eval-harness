@@ -1,0 +1,21 @@
+{
+  "probe": "none_128",
+  "request_max_tokens": 128,
+  "extra": {
+    "chat_template_kwargs": {
+      "reasoning_effort": "none"
+    }
+  },
+  "finish_reason": "length",
+  "usage": {
+    "prompt_tokens": 32,
+    "completion_tokens": 128,
+    "total_tokens": 160,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "has_thinking": true,
+  "has_final_channel": false,
+  "content": "<|message_model|><|content_thinking|>The user asks: \"Explain why 17 is prime, then return {\"answer\":\"17\"}.\" Need answer with explanation and final JSON. Need ensure final includes explanation and JSON? They specifically say then return {\"answer\":\"17\"}. We can explain briefly then output JSON. Need be accurate: 17 is prime because it has no positive divisors other than 1 and itself. Check primes up to sqrt(17) \u22484.12: 2,3. 17 odd not divisible by 2; digit sum 8 not divisible by 3; not divisible by "
+}

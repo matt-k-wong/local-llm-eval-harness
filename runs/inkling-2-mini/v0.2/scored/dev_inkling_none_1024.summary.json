@@ -1,0 +1,57 @@
+{
+  "planned": 12,
+  "completed": 12,
+  "incomplete": false,
+  "outcomes": {
+    "correct": 11,
+    "wrong_answer": 0,
+    "invalid_final_format": 0,
+    "output_limit_no_final": 1,
+    "infrastructure_error": 0
+  },
+  "accuracy": 0.9167,
+  "median_latency_s": 12.804,
+  "median_latency_by_difficulty_s": {
+    "hard": 17.165,
+    "medium": 11.13
+  },
+  "median_completion_tokens": 246.0,
+  "cells": {
+    "instruction_following/hard": {
+      "n": 2,
+      "correct": 2,
+      "cap_no_final": 0,
+      "invalid": 0
+    },
+    "instruction_following/medium": {
+      "n": 2,
+      "correct": 2,
+      "cap_no_final": 0,
+      "invalid": 0
+    },
+    "multi_step_reasoning/hard": {
+      "n": 2,
+      "correct": 2,
+      "cap_no_final": 0,
+      "invalid": 0
+    },
+    "multi_step_reasoning/medium": {
+      "n": 2,
+      "correct": 2,
+      "cap_no_final": 0,
+      "invalid": 0
+    },
+    "programming_reasoning/hard": {
+      "n": 2,
+      "correct": 1,
+      "cap_no_final": 1,
+      "invalid": 0
+    },
+    "programming_reasoning/medium": {
+      "n": 2,
+      "correct": 2,
+      "cap_no_final": 0,
+      "invalid": 0
+    }
+  }
+}
